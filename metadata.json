@@ -1,0 +1,6 @@
+{
+  "name": "CBC TOPPER",
+  "description": "Enterprise-grade Learning Management System (LMS) featuring Student Portal, File Explorer content manager, Video Lecture Player, Course Builder, and Admin Management Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
